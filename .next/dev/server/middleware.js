@@ -1,0 +1,10 @@
+var R=require("./chunks/[turbopack]_runtime.js")("server/middleware.js")
+R.c("server/chunks/node_modules_next_headers_b3813e43.js")
+R.c("server/chunks/node_modules_next_6ba177ec._.js")
+R.c("server/chunks/node_modules_@clerk_shared_dist_runtime_3e8b0790._.js")
+R.c("server/chunks/node_modules_@clerk_backend_dist_4713fa8a._.js")
+R.c("server/chunks/node_modules_@clerk_nextjs_dist_esm_89222e49._.js")
+R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_ff18fdf0._.js")
+R.c("server/chunks/[root-of-the-server]__12f3b384._.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/middleware.js { INNER_MIDDLEWARE_MODULE => \"[project]/proxy.ts [middleware] (ecmascript)\" } [middleware] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/middleware.js { INNER_MIDDLEWARE_MODULE => \"[project]/proxy.ts [middleware] (ecmascript)\" } [middleware] (ecmascript)").exports
